@@ -1,0 +1,4 @@
+db.sqlite3
+mb_pro/__pycache__
+posts/__pycache__
+posts/migrations/__pycache__
