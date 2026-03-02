@@ -1,4 +1,15 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Django local database (development only)
 db.sqlite3
-mb_pro/__pycache__
-posts/__pycache__
-posts/migrations/__pycache__
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Ignore cache inside any folder
+**/__pycache__/
