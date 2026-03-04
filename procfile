@@ -1,0 +1,2 @@
+web: gunicorn mb_pro.wsgi --log-file -
+
